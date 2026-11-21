@@ -49,7 +49,6 @@
     "dandelion": "Dandelion",
     "dark_oak_door": "Dark Oak Door",
     "diorite": "Diorite",
-    "gold_nugget": "Vagt Coin",
     "granite": "Granite",
     "jungle_door": "Jungle Door",
     "lilac": "Lilac",
@@ -89,5 +88,8 @@
     "white_tulip": "White Tulip",
     "white_wool": "White Wool",
     "*_banner": "Banner"
+  },
+  "names": {
+    "Vagt Coin!": "Vagt Coin"
   }
 }
