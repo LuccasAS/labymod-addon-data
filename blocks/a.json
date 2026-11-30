@@ -65,8 +65,7 @@
     "diamond_pickaxe fortune:1-3 ...": "Fortune Pickaxe"
   },
   "names": {
-    "Legend Boots": "Legends Boots",
-    "-> Mythic Key <- (#*)": "Mythic Key"
+    "-> Mythic Key <-": "Mythic Key"
   },
   "kitReceived": "Received kit {kit}-a.",
   "kits": {
@@ -90,27 +89,27 @@
       "name": "Konge",
       "cooldown": "2d"
     },
-    "bf2026": {
+    "bf.2026": {
       "name": "BF2026",
       "cooldown": "2d"
     },
-    "bf2025": {
+    "bf.2025": {
       "name": "BF2025",
       "cooldown": "2d"
     },
-    "bf2024": {
+    "bf.2024": {
       "name": "BF2024",
       "cooldown": "2d"
     },
-    "bf2023": {
+    "bf.2023": {
       "name": "BF2023",
       "cooldown": "2d"
     },
-    "bf2022": {
+    "bf.2022": {
       "name": "BF2022",
       "cooldown": "2d"
     },
-    "bf2021": {
+    "bf.2021": {
       "name": "BF2021",
       "cooldown": "2d"
     },
