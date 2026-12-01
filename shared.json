@@ -17,6 +17,14 @@
   "ignore": [
     "Celler"
   ],
+  "tooltips": {
+    "container.chest": [],
+    "container.chestDouble": [],
+    "container.enderchest": [],
+    "Vault #*": [],
+    "Auktion Menu": ["tripwire_hook"],
+    "Auktioner": []
+  },
   "notOwners": [
     "ukendt",
     "ejer",
