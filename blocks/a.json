@@ -71,51 +71,63 @@
   "kits": {
     "madchemist": {
       "name": "Madchemist",
-      "resetsAt": "00:00"
+      "cooldown": "24h",
+      "received": "Received kit madchemist-a."
     },
     "legend": {
       "name": "Legend",
-      "resetsAt": "00:00"
+      "cooldown": "24h",
+      "received": "Received kit legend-a."
     },
     "titan": {
       "name": "Titan",
-      "resetsAt": "00:00"
+      "cooldown": "24h",
+      "received": "Received kit titan-a."
     },
     "op": {
       "name": "OP",
-      "cooldown": "2d"
+      "cooldown": "2d",
+      "received": "Received kit op-a."
     },
     "konge": {
       "name": "Konge",
-      "cooldown": "2d"
+      "cooldown": "2d",
+      "received": "Received kit konge-a."
     },
     "bf.2026": {
       "name": "BF2026",
-      "cooldown": "2d"
+      "cooldown": "2d",
+      "received": "Received kit bf2026-a."
     },
     "bf.2025": {
       "name": "BF2025",
-      "cooldown": "2d"
+      "cooldown": "2d",
+      "received": "Received kit bf2025-a."
     },
     "bf.2024": {
       "name": "BF2024",
-      "cooldown": "2d"
+      "cooldown": "2d",
+      "received": "Received kit bf2024-a."
     },
     "bf.2023": {
       "name": "BF2023",
-      "cooldown": "2d"
+      "cooldown": "2d",
+      "received": "Received kit bf2023-a."
     },
     "bf.2022": {
       "name": "BF2022",
-      "cooldown": "2d"
+      "cooldown": "2d",
+      "received": "Received kit bf2022-a."
     },
     "bf.2021": {
       "name": "BF2021",
-      "cooldown": "2d"
+      "cooldown": "2d",
+      "received": "Received kit bf2021-a."
     },
     "bf": {
       "name": "BF",
-      "cooldown": "2d"
+      "cooldown": "2d",
+      "received": "Received kit bf-a."
     }
   },
   "vaults": {
