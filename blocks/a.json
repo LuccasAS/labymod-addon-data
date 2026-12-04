@@ -67,22 +67,26 @@
   "names": {
     "-> Mythic Key <-": "Mythic Key"
   },
-  "kitReceived": "Received kit {kit}-a.",
   "kits": {
     "madchemist": {
       "name": "Madchemist",
-      "cooldown": "24h",
+      "resetAt": "00:00",
       "received": "Received kit madchemist-a."
     },
     "legend": {
       "name": "Legend",
-      "cooldown": "24h",
+      "resetAt": "00:00",
       "received": "Received kit legend-a."
     },
     "titan": {
       "name": "Titan",
-      "cooldown": "24h",
+      "resetAt": "00:00",
       "received": "Received kit titan-a."
+    },
+    "keys": {
+      "name": "Keys",
+      "cooldown": "4d",
+      "received": "| CRATES | You now have 3x glowstone crate key(s)."
     },
     "op": {
       "name": "OP",
@@ -94,32 +98,32 @@
       "cooldown": "2d",
       "received": "Received kit konge-a."
     },
-    "bf.2026": {
+    "bf2026": {
       "name": "BF2026",
       "cooldown": "2d",
       "received": "Received kit bf2026-a."
     },
-    "bf.2025": {
+    "bf2025": {
       "name": "BF2025",
       "cooldown": "2d",
       "received": "Received kit bf2025-a."
     },
-    "bf.2024": {
+    "bf2024": {
       "name": "BF2024",
       "cooldown": "2d",
       "received": "Received kit bf2024-a."
     },
-    "bf.2023": {
+    "bf2023": {
       "name": "BF2023",
       "cooldown": "2d",
       "received": "Received kit bf2023-a."
     },
-    "bf.2022": {
+    "bf2022": {
       "name": "BF2022",
       "cooldown": "2d",
       "received": "Received kit bf2022-a."
     },
-    "bf.2021": {
+    "bf2021": {
       "name": "BF2021",
       "cooldown": "2d",
       "received": "Received kit bf2021-a."
