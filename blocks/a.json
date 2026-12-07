@@ -138,7 +138,6 @@
     "frederik": {
       "name": "VV A",
       "loadingBar": "VVA",
-      "disableType": "A",
       "personalCooldown": "12h",
       "globalCooldown": "30m",
       "failedCooldown": "5m",
@@ -147,7 +146,6 @@
     "bank": {
       "name": "VV A+",
       "loadingBar": "ABANK",
-      "disableType": "APLUS",
       "personalCooldown": "3h",
       "globalCooldown": "1h",
       "failedCooldown": "10m",
