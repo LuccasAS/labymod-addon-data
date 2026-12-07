@@ -136,15 +136,22 @@
   },
   "vaults": {
     "frederik": {
-      "name": "Vagt Vault A",
-      "robbing": "VAGT-ALARM: {player} forsøger at røve vagternes værdi-boks i A!",
-      "robbed": "VAGT-ALARM: {player} gennemførte et røveri i vagternes værdi-boks i A!",
-      "cancelled": "Du afbrød røveriet! - Og fik derfor ikke noget udbytte!",
-      "wait": "Røveri: Du kan først røve vagten igen om {time}",
-      "robbingTime": "8s",
+      "name": "VV A",
+      "loadingBar": "VVA",
+      "disableType": "A",
       "personalCooldown": "12h",
       "globalCooldown": "30m",
-      "failedCooldown": "5m"
+      "failedCooldown": "5m",
+      "disabledCooldown": "60m"
+    },
+    "bank": {
+      "name": "VV A+",
+      "loadingBar": "ABANK",
+      "disableType": "APLUS",
+      "personalCooldown": "3h",
+      "globalCooldown": "1h",
+      "failedCooldown": "10m",
+      "disabledCooldown": "60m"
     }
   }
 }
